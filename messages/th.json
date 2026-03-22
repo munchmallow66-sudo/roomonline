@@ -1,0 +1,65 @@
+{
+  "common": {
+    "appName": "RoomBook",
+    "loading": "กำลังโหลด...",
+    "error": "ข้อผิดพลาด",
+    "success": "สำเร็จ",
+    "cancel": "ยกเลิก",
+    "save": "บันทึก",
+    "delete": "ลบ",
+    "edit": "แก้ไข",
+    "back": "กลับ",
+    "next": "ถัดไป",
+    "submit": "ส่ง",
+    "search": "ค้นหา",
+    "filter": "กรอง",
+    "noResults": "ไม่พบผลลัพธ์",
+    "confirm": "ยืนยัน"
+  },
+  "auth": {
+    "signIn": "เข้าสู่ระบบ",
+    "signUp": "สมัครสมาชิก",
+    "signOut": "ออกจากระบบ",
+    "email": "อีเมล",
+    "password": "รหัสผ่าน",
+    "confirmPassword": "ยืนยันรหัสผ่าน",
+    "fullName": "ชื่อ-นามสกุล",
+    "welcomeBack": "กรอกข้อมูลเพื่อเข้าสู่ระบบของคุณ",
+    "createAccount": "สร้างบัญชี",
+    "getStarted": "กรอกข้อมูลเพื่อเริ่มต้นใช้งาน",
+    "noAccount": "ยังไม่มีบัญชี?",
+    "hasAccount": "มีบัญชีอยู่แล้ว?",
+    "forgotPassword": "ลืมรหัสผ่าน?",
+    "errors": {
+      "invalidCredentials": "อีเมลหรือรหัสผ่านไม่ถูกต้อง",
+      "somethingWrong": "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง",
+      "emailExists": "อีเมลนี้ถูกลงทะเบียนแล้ว"
+    }
+  },
+  "dashboard": {
+    "title": "แดชบอร์ด",
+    "welcomeBack": "ยินดีต้อนรับกลับ",
+    "upcomingBookings": "การจองที่กำลังจะถึง",
+    "noUpcoming": "ไม่มีการจองที่กำลังจะถึง",
+    "bookARoom": "จองห้อง",
+    "viewCalendar": "ดูปฏิทิน",
+    "browseRooms": "ดูห้องทั้งหมด"
+  },
+  "rooms": {
+    "title": "ห้องประชุม",
+    "available": "ว่าง",
+    "maintenance": "ปิดปรับปรุง",
+    "bookNow": "จองเลย",
+    "capacity": "ความจุ",
+    "people": "คน"
+  },
+  "bookings": {
+    "title": "จองห้อง",
+    "calendar": "ปฏิทินการจอง",
+    "selectRoom": "เลือกห้อง",
+    "selectDate": "เลือกวันที่",
+    "selectTime": "เลือกเวลา",
+    "confirmBooking": "ยืนยันการจอง",
+    "bookingConfirmed": "จองสำเร็จเรียบร้อย"
+  }
+}

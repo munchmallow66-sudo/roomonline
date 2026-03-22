@@ -1,0 +1,65 @@
+{
+  "common": {
+    "appName": "RoomBook",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "noResults": "No results found",
+    "confirm": "Confirm"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "fullName": "Full Name",
+    "welcomeBack": "Enter your credentials to access your account",
+    "createAccount": "Create an Account",
+    "getStarted": "Enter your information to get started",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "forgotPassword": "Forgot password?",
+    "errors": {
+      "invalidCredentials": "Invalid email or password",
+      "somethingWrong": "Something went wrong. Please try again.",
+      "emailExists": "Email already registered"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcomeBack": "Welcome back",
+    "upcomingBookings": "Upcoming Bookings",
+    "noUpcoming": "No upcoming bookings",
+    "bookARoom": "Book a Room",
+    "viewCalendar": "View Calendar",
+    "browseRooms": "Browse Rooms"
+  },
+  "rooms": {
+    "title": "Meeting Rooms",
+    "available": "Available",
+    "maintenance": "Maintenance",
+    "bookNow": "Book Now",
+    "capacity": "Capacity",
+    "people": "people"
+  },
+  "bookings": {
+    "title": "Book a Room",
+    "calendar": "Booking Calendar",
+    "selectRoom": "Select Room",
+    "selectDate": "Select Date",
+    "selectTime": "Select Time",
+    "confirmBooking": "Confirm Booking",
+    "bookingConfirmed": "Booking confirmed successfully"
+  }
+}

@@ -1,0 +1,1 @@
+You can easily push your code by running the `push.bat` file I created. After the code is pushed, I can use my browser subagent to automate the Vercel deployment for you if you'd like, or you can click the Vercel link to complete it.
